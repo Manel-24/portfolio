@@ -104,8 +104,8 @@
                         </p>
                         <p>
                             <strong>Je recherche un stage de fin d’études (PFE) de 6 mois</strong> en Data Science,
-                            Machine Learning ou Intelligence Artificielle, <strong>à partir de janvier 2027, en
-                            Tunisie</strong>.
+                            Machine Learning ou Intelligence Artificielle, <strong>à partir de janvier 2027
+                           </strong>.
                         </p>
                         <div class="info-grid">
                             <div class="info-item">
@@ -335,6 +335,58 @@
             <div class="container">
                 <h2 class="section-title" data-heading="Portfolio">Projets Réalisés</h2>
                 <div class="projects-grid">
+                     <!-- PPE Compliance Detector -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img color-1">
+                                <i class="fas fa-helmet-safety"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-date">2026-2027 · Tek-up</span>
+                            <h3 class="project-title">PPE Compliance Detector - Détection d’EPI sur images de chantier</h3>
+                            <p class="project-desc">
+                                Détection de 12 classes (personnes, EPI, 5 classes de non-conformité) avec Ultralytics YOLO ; comparaison de 3 entraînements (YOLOv8n, YOLO11s) et sélection sur la validation (mAP50-95 : 0,575). Export ONNX INT8 (11,98 Mo, latence p50 de 42 ms sur CPU), API FastAPI avec ONNX Runtime et interface React (téléversement, galerie, webcam), avec un verdict de conformité par règle géométrique. Traçabilité MLOps : pipeline DVC, suivi et registre de modèles MLflow, empreinte SHA-256, Docker et CI GitHub Actions (87 tests pytest, 17 tests Vitest).
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Ultralytics YOLO11</span>
+                                <span>ONNX Runtime</span>
+                                <span>FastAPI</span>
+                                <span>React</span>
+                                <span>DVC</span>
+                                <span>MLflow</span>
+                                <span>Docker</span>
+                                <span>GitHub Actions</span>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- Assistant documentation versionnée -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <div class="placeholder-img color-2">
+                                <i class="fas fa-book"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-date">2026 · Tek-up</span>
+                            <h3 class="project-title">Assistant de documentation technique versionnée - RAG sur Python 3.12 / 3.13</h3>
+                            <p class="project-desc">
+                                Assistant RAG qui répond aux questions sur la documentation officielle de Python 3.12 et 3.13, avec citations et liens vers les sources ; 12 183 passages découpés par section RST et filtrés par version. Recherche hybride BM25 + embeddings multilingues (FastEmbed, ChromaDB) fusionnés par RRF. Agent LangGraph (routeur, appel d’outil, génération) relié à un serveur MCP à 3 outils (recherche, comparaison de versions, dépannage), génération avec gpt-oss-120b via Groq et interface Streamlit. Benchmark de 68 questions (Recall@5, MRR) : l’hybride améliore le français (0,625 contre 0,375 pour BM25 seul) mais pas l’anglais (0,750 contre 0,904).
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>LangGraph</span>
+                                <span>MCP (FastMCP)</span>
+                                <span>BM25</span>
+                                <span>ChromaDB</span>
+                                <span>FastEmbed</span>
+                                <span>Groq</span>
+                                <span>Streamlit</span>
+                                <span>pytest</span>
+                            </div>
+                        </div>
+                    </article>
 
                     <!-- FikraOps -->
                     <article class="project-card">
